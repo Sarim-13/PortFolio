@@ -1,0 +1,53 @@
+.auto-comment-generator {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-top: 12px;
+  background: #fdfdfd;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.auto-comment-generator h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #0a66c2;
+}
+
+.auto-comment-generator select,
+.auto-comment-generator textarea {
+  margin: 6px 0;
+  width: 100%;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.auto-comment-generator button {
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.generate-comment-btn {
+  background-color: #0a66c2;
+  color: white;
+}
+
+.generate-comment-btn:hover {
+  background-color: #004182;
+}
+
+.post-comment-btn {
+  background-color: #34a853;
+  color: white;
+  margin-left: 6px;
+}
+
+.post-comment-btn:hover {
+  background-color: #0c7a3f;
+}
